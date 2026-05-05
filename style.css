@@ -1,0 +1,88 @@
+body{
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:rgba(48, 123, 133, 0.808);
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    background:url(clock.jpg);
+}
+.login-box{
+    background-color:pink;
+    padding: 30px;
+    border-radius: 50px;
+    width: 300px;
+    box-shadow: 0 0 20px;
+    text-align: center;
+}
+ 
+h2{
+    margin-bottom: 30px;
+} 
+
+input{
+    width: 90%;
+    padding:12px;
+    margin: 10px 0;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+button{
+    padding: 10px 20px;
+    border: none;
+    background-color:rgba(209, 10, 10, 0.849);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: lightcyan;
+}
+
+
+.container{
+    width:100%;
+    display: flex;
+    justify-content: center;
+}
+
+#errormsg{
+    color:red;
+    margin-top: 10px;
+}
+
+/*Moblie*/
+@media(max-width:480px){
+    .login-box{
+        padding: 20px;
+    }
+
+h2{
+    font-size: 22px;
+  }
+}
+
+/*laptop*/
+@media(min-width:769px)and 
+(max-width:1024px){
+    .login-box{
+        max-width: 500px;
+    }
+}
+
+/*tablet*/
+@media(min-width:481px)and (max-width:768px){
+    .login-box{
+        max-width: 450px;
+    }
+}
+
+/*destop*/
+@media(min-width:1024px){
+    .login-box{
+        max-width: 550px;
+    }
+}
